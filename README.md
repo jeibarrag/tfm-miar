@@ -62,4 +62,4 @@ pip install -r requirements.txt
 ## Integrantes
 
 - @jeibarrag
-- *Compañero/a por agregar*
+- @miguellaversa
