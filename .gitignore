@@ -13,6 +13,13 @@ data/processed/*
 models/*
 !models/.gitkeep
 
+# Hito 2. Regenerar localmente los valores horarios de XM y sus predicciones.
+reports/hito2/serie.csv
+reports/hito2/predicciones.csv
+reports/hito2/pronosticos_desde_2023.csv
+reports/replica/
+reports/nueva_descarga/
+
 # Secretos y configuración local
 .env
 *.key
